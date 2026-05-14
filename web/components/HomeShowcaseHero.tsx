@@ -72,7 +72,7 @@ function ConnectorWeb({ reduce }: { reduce: boolean }) {
 }
 
 export function HomeShowcaseHero({ heroImages }: Props) {
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotion() ?? false;
   const { i, src, thumb } = useHeroSlide(heroImages);
   const floatClass = reduce ? "" : "motion-safe:animate-home-hero-float";
   const floatAltClass = reduce ? "" : "motion-safe:animate-home-hero-float-alt";
