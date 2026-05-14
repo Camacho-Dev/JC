@@ -1,0 +1,22 @@
+{
+  "name": "jc-constructora",
+  "private": true,
+  "description": "Sitio cliente (web 3000) + API demo + admin. Portal 3020 opcional.",
+  "scripts": {
+    "api": "npm run start --prefix demo-server",
+    "api:lan": "npm run start:lan --prefix demo-server",
+    "web": "npm run dev --prefix web",
+    "web:lan": "npm run dev:lan --prefix web",
+    "web:fresh": "npm run clean --prefix web && npm run web",
+    "web:preview": "npm run preview --prefix web",
+    "admin": "npm run dev --prefix web-admin",
+    "admin:lan": "npm run dev:lan --prefix web-admin",
+    "portal": "npm run dev --prefix web-portal",
+    "dev": "concurrently -n api,web,admin -c blue,green,magenta \"npm run api\" \"npm run web\" \"npm run admin\"",
+    "dev:lan": "concurrently -n api,web,admin -c blue,green,magenta \"npm run api:lan\" \"npm run web:lan\" \"npm run admin:lan\"",
+    "install:all": "npm install --prefix demo-server && npm install --prefix web && npm install --prefix web-admin && npm install --prefix web-portal && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

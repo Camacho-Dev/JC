@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceso | JC Constructora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body class="page-login">
+  <div class="noise" aria-hidden="true"></div>
+  <a class="back-home" href="index.html">← Volver al sitio</a>
+  <main class="login-shell">
+    <section class="login-panel login-brand" aria-hidden="false">
+      <div class="login-brand-inner">
+        <p class="login-kicker">Portal seguro</p>
+        <h1 class="login-title">JC Constructora</h1>
+        <p class="login-lead">Seguimiento de obra, documentos y pagos para clientes y aliados estratégicos.</p>
+        <ul class="login-bullets">
+          <li>Avance fotográfico semanal</li>
+          <li>Planos y albaranes centralizados</li>
+          <li>Mensajería con tu residente de obra</li>
+        </ul>
+      </div>
+      <div class="login-glow"></div>
+    </section>
+    <section class="login-panel login-form-wrap">
+      <div class="login-card">
+        <div class="login-card-head">
+          <span class="logo-mark">JC</span>
+          <div>
+            <h2 class="login-form-title">Iniciar sesión</h2>
+            <p class="muted small">Demostración: usa cualquier correo y contraseña de 6+ caracteres.</p>
+          </div>
+        </div>
+        <form id="login-form" class="login-form" novalidate>
+          <label>Correo corporativo<input name="email" type="email" autocomplete="username" required placeholder="tu@empresa.com" /></label>
+          <label>Contraseña<input name="password" type="password" autocomplete="current-password" required minlength="6" placeholder="••••••••" /></label>
+          <label class="login-row">
+            <span class="login-check"><input type="checkbox" name="remember" /> Recordarme</span>
+            <a href="#" class="login-link">¿Olvidaste tu acceso?</a>
+          </label>
+          <button class="btn btn-primary login-submit" type="submit">Entrar al portal</button>
+          <p class="login-msg" data-login-msg role="status" aria-live="polite"></p>
+        </form>
+        <p class="login-foot muted small">¿Nuevo proyecto? <a class="login-link" href="index.html#contacto">Solicita acceso</a> con tu número de contrato.</p>
+      </div>
+    </section>
+  </main>
+  <p class="login-credits muted small">Developer Brayan Camacho · by Mtro Boty</p>
+  <script src="js/login.js" defer></script>
+</body>
+</html>

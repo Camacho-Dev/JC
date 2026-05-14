@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+
+# Next.js / builds
+.next/
+out/
+build/
+dist/
+
+# Entorno y secretos (no subir claves)
+.env
+.env.*
+!.env.example
+
+# Vercel / deploy local
+.vercel/
+
+# Logs y caché
+*.log
+npm-debug.log*
+.turbo
+*.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+
+# Tests
+coverage/
