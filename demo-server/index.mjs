@@ -391,7 +391,10 @@ app.patch("/api/site", (req, res) => {
 seed();
 
 const listenLan = process.argv.includes("--lan");
-const LISTEN_HOST = process.env.LISTEN_HOST || (listenLan ? "0.0.0.0" : "127.0.0.1");
+/** En Railway/Render PORT viene del host; hay que escuchar en 0.0.0.0, no solo localhost. */
+const LISTEN_HOST =
+  process.env.LISTEN_HOST ||
+  (process.env.PORT ? "0.0.0.0" : listenLan ? "0.0.0.0" : "127.0.0.1");
 
 app.listen(PORT, LISTEN_HOST, () => {
   console.log(`JC demo API en http://127.0.0.1:${PORT}`);

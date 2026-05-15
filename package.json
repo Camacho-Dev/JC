@@ -3,6 +3,7 @@
   "private": true,
   "description": "Sitio cliente (web 3000) + API demo + admin. Portal 3020 opcional.",
   "scripts": {
+    "start": "npm run start --prefix demo-server",
     "api": "npm run start --prefix demo-server",
     "api:lan": "npm run start:lan --prefix demo-server",
     "web": "npm run dev --prefix web",
